@@ -1,0 +1,3 @@
+environment,records,total_requests,total_storage_gb,estimated_cost_cu,budget_limit_cu,remaining_budget_cu,budget_utilization_pct,budget_status
+local,11,51163,62,1292.222,1400.0,107.77800000000002,92.30157142857142,WITHIN BUDGET
+preview,13,60594,102,1723.337,1800.0,76.66300000000001,95.74094444444444,WITHIN BUDGET

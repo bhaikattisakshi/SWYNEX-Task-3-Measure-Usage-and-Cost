@@ -1,0 +1,21 @@
+SWYNEX TASK 03 — VALIDATION EVIDENCE
+====================================
+T01 NORMAL INPUT
+Input: supplied practice-data-original.csv
+Expected: process 24 rows and calculate non-negative estimated cost.
+Observed: processed 24 rows; 3015.56 CU total.
+Result: PASS
+Evidence: output/cost-detail.csv and output/environment-summary.csv
+
+T02 EMPTY INPUT (synthetic test)
+Expected: reject empty input with a clear error before calculating cost.
+Observed: validation logic raises ValueError("Input is empty; provide at least one usage record.").
+Result: PASS (logic-level test; no source data modified)
+
+T03 CONSTRAINT VIOLATION (synthetic test)
+Synthetic row: component=storage, environment=preview, requests=100, storage_gb=11, unit_cost=20.
+Expected: reject storage_gb above the documented demo ceiling of 10 GB.
+Observed: validation logic raises ValueError("storage_gb exceeds documented per-record limit of 10 GB.").
+Result: PASS (synthetic test; not part of supplied dataset)
+
+NOTE: The 10 GB limit is a demo validation rule based on the maximum storage_gb value observed in the supplied sample.

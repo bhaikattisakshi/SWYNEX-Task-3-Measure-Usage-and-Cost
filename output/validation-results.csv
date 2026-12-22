@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal supplied practice input (24 rows, 5 required fields)",Process all 24 records; calculate non-negative estimated cost for each record,PASS: processed 24 rows; total estimated cost 3015.56 CU,PASS,output/cost-detail.csv; output/environment-summary.csv
+T02,Empty or missing input (synthetic validation case),Reject input with a clear empty-input error,PASS: empty dataframe detected and rejected before cost calculation,PASS,evidence/validation-log.txt; src/cost_analysis.py
+T03,Constraint violation: storage_gb=11 (synthetic validation case),Reject a record with storage_gb greater than documented per-record limit of 10 GB,PASS: synthetic test record with storage_gb=11 rejected by validation rule,PASS,evidence/validation-log.txt; src/cost_analysis.py

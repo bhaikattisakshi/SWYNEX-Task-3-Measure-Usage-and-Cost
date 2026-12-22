@@ -1,0 +1,9 @@
+ORIGINAL-TO-OUTPUT WORKFLOW
+1. Read supplied Task Brief, Learning Guide, practice-data.csv, data-dictionary.csv and validation-template.csv.
+2. Preserve original inputs unchanged under input/.
+3. Read the designated practice CSV (24 records, 5 fields).
+4. Validate required columns, missing values, numeric non-negative values, allowed categories and the demo storage ceiling.
+5. Apply the documented estimate: requests / 1,000 * unit_cost (generic CU).
+6. Export row-level costs, environment budget summary and component summary.
+7. Run normal, empty-input and constraint-violation validation cases.
+8. Record assumptions, limits and reproduction instructions in README.md.

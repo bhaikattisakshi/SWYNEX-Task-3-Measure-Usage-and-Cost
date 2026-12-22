@@ -1,0 +1,25 @@
+component,environment,requests,storage_gb,unit_cost,estimated_cost_cu,budget_status
+storage,preview,6694,10,30,200.82,Within budget
+storage,local,953,5,21,20.012999999999998,Within budget
+storage,local,5577,7,21,117.117,Within budget
+storage,preview,7753,8,33,255.849,Within budget
+network,preview,6358,9,33,209.814,Within budget
+storage,preview,222,9,34,7.548,Within budget
+compute,local,4130,3,27,111.50999999999999,Within budget
+storage,preview,8305,9,30,249.14999999999998,Within budget
+network,preview,360,9,23,8.28,Within budget
+compute,preview,742,6,26,19.292,Within budget
+storage,preview,3295,7,20,65.9,Within budget
+network,preview,9077,5,25,226.925,Within budget
+storage,local,530,6,22,11.66,Within budget
+storage,local,9462,2,30,283.86,Within budget
+storage,preview,6061,8,33,200.013,Within budget
+network,preview,7115,2,21,149.415,Within budget
+compute,local,9897,3,26,257.322,Within budget
+network,local,2177,9,23,50.071,Within budget
+compute,local,591,4,29,17.139,Within budget
+compute,local,3148,4,20,62.96,Within budget
+network,preview,1195,10,29,34.655,Within budget
+compute,local,7282,10,21,152.922,Within budget
+network,preview,3417,10,28,95.67599999999999,Within budget
+compute,local,7416,9,28,207.64800000000002,Within budget
